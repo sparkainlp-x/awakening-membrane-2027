@@ -1,0 +1,330 @@
+{
+ "primary": {
+  "base": 2027000,
+  "n": 48,
+  "arms": {
+   "sweep": {
+    "0": 0.0,
+    "0.05": 0.060282389322916664,
+    "0.08": 0.17608642578125,
+    "0.11": 0.4501546223958333,
+    "0.14": 0.6627197265625,
+    "0.18": 0.738037109375,
+    "0.22": 0.7854207356770834
+   },
+   "f50": 0.11703483920367536,
+   "observer": {
+    "crystallized": 0.0,
+    "order": 0.8453217018948237,
+    "mean_err": 1.8453217018948234,
+    "event": 0.0,
+    "censored_latency": 35.0
+   },
+   "clustered11": {
+    "crystallized": 0.12296549479166667,
+    "order": 0.826797860728404,
+    "mean_err": 1.5497075354553365,
+    "event": 0.0,
+    "censored_latency": 35.0
+   },
+   "against05": {
+    "crystallized": 0.5119425455729166,
+    "order": 0.766696246126877,
+    "mean_err": 0.5240375129067435,
+    "event": 0.020833333333333332,
+    "censored_latency": 34.875
+   },
+   "c10": {
+    "crystallized": 0.3406575520833333,
+    "order": 0.68317064003894,
+    "mean_err": 0.8510736052006619,
+    "event": 0.0,
+    "censored_latency": 35.0
+   },
+   "knowing_off": {
+    "crystallized": 0.18044026692708334,
+    "order": 0.6834498877780019,
+    "mean_err": 1.2248268807633345,
+    "event": 0.0,
+    "censored_latency": 35.0
+   },
+   "det03": {
+    "crystallized": 0.6257120768229166,
+    "order": 0.842843376085518,
+    "mean_err": 0.4095064365448234,
+    "event": 0.9375,
+    "censored_latency": 25.895833333333332
+   },
+   "depth95": {
+    "crystallized": 0.4482218424479167,
+    "order": 0.7152098252843436,
+    "mean_err": 0.6628032260124882,
+    "event": 0.0,
+    "censored_latency": 35.0
+   },
+   "depth30": {
+    "crystallized": 0.45916748046875,
+    "order": 0.7192793453130232,
+    "mean_err": 0.6438958461025615,
+    "event": 0.020833333333333332,
+    "censored_latency": 34.875
+   },
+   "proxy": {
+    "crystallized": 0.2859293619791667,
+    "order": 0.9245554446938978,
+    "mean_err": 1.3473621012019752,
+    "event": 0.0,
+    "censored_latency": 35.0
+   },
+   "shared": {
+    "crystallized": 0.7960611979166666,
+    "order": 0.889750169931021,
+    "mean_err": 0.18874898395100667,
+    "event": 1.0,
+    "censored_latency": 13.479166666666666
+   },
+   "individual": {
+    "crystallized": 0.6655476888020834,
+    "order": 0.8124611793969917,
+    "mean_err": 0.3214055254009121,
+    "event": 1.0,
+    "censored_latency": 21.354166666666668
+   },
+   "delay8_11": {
+    "crystallized": 0.27935791015625,
+    "order": 0.6648829877830429,
+    "mean_err": 0.9526879455534508,
+    "event": 0.0,
+    "censored_latency": 35.0
+   },
+   "delay8_22": {
+    "crystallized": 0.7685750325520834,
+    "order": 0.8835472753156681,
+    "mean_err": 0.17302826196900178,
+    "event": 1.0,
+    "censored_latency": 20.104166666666668
+   },
+   "delay8_22_repair": {
+    "crystallized": 0.8902180989583334,
+    "order": 0.9258272003386031,
+    "mean_err": 0.14298895121912739,
+    "event": 1.0,
+    "censored_latency": 19.416666666666668
+   },
+   "delay8_11_repair": {
+    "crystallized": 0.29150390625,
+    "order": 0.7619074423251311,
+    "mean_err": 1.085058022766488,
+    "event": 0.0,
+    "censored_latency": 35.0
+   },
+   "many_weak": {
+    "crystallized": 0.7259928385416666,
+    "order": 0.8661771456514428,
+    "mean_err": 0.2424573233490239,
+    "event": 1.0,
+    "censored_latency": 20.354166666666668
+   },
+   "removal": {
+    "crystallized": 0.7854207356770834,
+    "order": 0.8931059404126374,
+    "mean_err": 0.15256551987527453,
+    "event": 1.0,
+    "censored_latency": 9.5,
+    "post_final": 0.16046142578125,
+    "dip_rate": 1.0,
+    "recovered_rate": 0.0
+   },
+   "removal_dist": {
+    "n": 48,
+    "mean": 0.16046142578125,
+    "sd": 0.030744089565195486,
+    "median": 0.1591796875,
+    "q05": 0.116650390625,
+    "q95": 0.211865234375,
+    "iqr": 0.046630859375,
+    "bimodality_coefficient": 0.5237642031356274,
+    "frac_below_050": 1.0,
+    "frac_middle": 0.0,
+    "frac_above_theta": 0.0
+   }
+  },
+  "claims": {
+   "A1": true,
+   "A2": true,
+   "A3": true,
+   "A4": true,
+   "A5": false,
+   "A6": false,
+   "A7": true,
+   "A8": true,
+   "A9": true,
+   "A10": true
+  },
+  "passed": 8
+ },
+ "robustness": {
+  "base": 2028000,
+  "n": 48,
+  "arms": {
+   "sweep": {
+    "0": 0.0,
+    "0.05": 0.060506184895833336,
+    "0.08": 0.17451985677083334,
+    "0.11": 0.4552001953125,
+    "0.14": 0.6605631510416666,
+    "0.18": 0.74017333984375,
+    "0.22": 0.7808837890625
+   },
+   "f50": 0.11654448187041808,
+   "observer": {
+    "crystallized": 0.0,
+    "order": 0.8442645672481363,
+    "mean_err": 1.8442645672481364,
+    "event": 0.0,
+    "censored_latency": 35.0
+   },
+   "clustered11": {
+    "crystallized": 0.12420654296875,
+    "order": 0.8257115487646347,
+    "mean_err": 1.5465829255189505,
+    "event": 0.0,
+    "censored_latency": 35.0
+   },
+   "against05": {
+    "crystallized": 0.50885009765625,
+    "order": 0.7644352067501305,
+    "mean_err": 0.5266483412573725,
+    "event": 0.0,
+    "censored_latency": 35.0
+   },
+   "c10": {
+    "crystallized": 0.3446451822916667,
+    "order": 0.6849901895171007,
+    "mean_err": 0.8483765698091624,
+    "event": 0.0,
+    "censored_latency": 35.0
+   },
+   "knowing_off": {
+    "crystallized": 0.18007405598958334,
+    "order": 0.683681587182584,
+    "mean_err": 1.2282457938895952,
+    "event": 0.0,
+    "censored_latency": 35.0
+   },
+   "det03": {
+    "crystallized": 0.6223958333333334,
+    "order": 0.8409784547008399,
+    "mean_err": 0.4093931912181674,
+    "event": 0.9791666666666666,
+    "censored_latency": 25.645833333333332
+   },
+   "depth95": {
+    "crystallized": 0.452392578125,
+    "order": 0.7151933989459884,
+    "mean_err": 0.6409780953533475,
+    "event": 0.0,
+    "censored_latency": 35.0
+   },
+   "depth30": {
+    "crystallized": 0.4667154947916667,
+    "order": 0.7203927479045875,
+    "mean_err": 0.6212905200302689,
+    "event": 0.0,
+    "censored_latency": 35.0
+   },
+   "proxy": {
+    "crystallized": 0.2895914713541667,
+    "order": 0.9251991704879948,
+    "mean_err": 1.3420525779615569,
+    "event": 0.0,
+    "censored_latency": 35.0
+   },
+   "shared": {
+    "crystallized": 0.7960001627604166,
+    "order": 0.8891542025599506,
+    "mean_err": 0.18626479348554267,
+    "event": 1.0,
+    "censored_latency": 13.479166666666666
+   },
+   "individual": {
+    "crystallized": 0.6637166341145834,
+    "order": 0.8114701482066161,
+    "mean_err": 0.32087492000935214,
+    "event": 1.0,
+    "censored_latency": 21.458333333333332
+   },
+   "delay8_11": {
+    "crystallized": 0.2770792643229167,
+    "order": 0.6574166282850991,
+    "mean_err": 0.944720444725618,
+    "event": 0.0,
+    "censored_latency": 35.0
+   },
+   "delay8_22": {
+    "crystallized": 0.7635904947916666,
+    "order": 0.8816782163489446,
+    "mean_err": 0.1728428663963507,
+    "event": 1.0,
+    "censored_latency": 20.270833333333332
+   },
+   "delay8_22_repair": {
+    "crystallized": 0.8870035807291666,
+    "order": 0.9245241430561725,
+    "mean_err": 0.14350029891230323,
+    "event": 1.0,
+    "censored_latency": 19.416666666666668
+   },
+   "delay8_11_repair": {
+    "crystallized": 0.2948201497395833,
+    "order": 0.7576772082522464,
+    "mean_err": 1.0748104128525746,
+    "event": 0.0,
+    "censored_latency": 35.0
+   },
+   "many_weak": {
+    "crystallized": 0.7210286458333334,
+    "order": 0.8654424141771481,
+    "mean_err": 0.24381972147525818,
+    "event": 1.0,
+    "censored_latency": 20.395833333333332
+   },
+   "removal": {
+    "crystallized": 0.7808837890625,
+    "order": 0.8925783561590391,
+    "mean_err": 0.15121491745061982,
+    "event": 1.0,
+    "censored_latency": 9.729166666666666,
+    "post_final": 0.15877278645833334,
+    "dip_rate": 1.0,
+    "recovered_rate": 0.0
+   },
+   "removal_dist": {
+    "n": 48,
+    "mean": 0.15877278645833334,
+    "sd": 0.02808095189661524,
+    "median": 0.15673828125,
+    "q05": 0.113623046875,
+    "q95": 0.20791015624999998,
+    "iqr": 0.02587890625,
+    "bimodality_coefficient": 0.32878822603154856,
+    "frac_below_050": 1.0,
+    "frac_middle": 0.0,
+    "frac_above_theta": 0.0
+   }
+  },
+  "claims": {
+   "A1": true,
+   "A2": true,
+   "A3": true,
+   "A4": true,
+   "A5": false,
+   "A6": false,
+   "A7": true,
+   "A8": true,
+   "A9": true,
+   "A10": true
+  },
+  "passed": 8
+ }
+}
